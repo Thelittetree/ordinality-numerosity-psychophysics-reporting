@@ -1,0 +1,11 @@
+data/
+outputs/
+*.edf
+*.EDF
+*.log
+*.local.json
+*.local.yml
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/

@@ -1,0 +1,53 @@
+{
+  "screen": 0,
+  "screens": {
+    "0": {
+      "viewing_distance_cm": 60,
+      "screen_size_cm": [
+        29.03,
+        18.87
+      ]
+    },
+    "1": {
+      "viewing_distance_cm": 60,
+      "screen_size_cm": null
+    }
+  },
+  "check_resolution_px": [
+    1470,
+    956
+  ],
+  "version": "report-rotated-mask",
+  "protocol_version": 4,
+  "window_size_px": [
+    1000,
+    850
+  ],
+  "snake_display": {
+    "area_radius_deg": 3,
+    "hexagon_side_deg": 0.284054,
+    "hexagon_outline_deg": 0.056575,
+    "marker_outline_deg": 0.012532
+  },
+  "marker_scale": 0.5,
+  "background_rgb255": [
+    128,
+    130,
+    128
+  ],
+  "response_screen_ms": null,
+  "selection_start": 5,
+  "practice_trials": 10,
+  "trials_per_rank": 20,
+  "ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}

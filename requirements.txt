@@ -1,0 +1,5 @@
+# Versions from the pilot environment (Python 3.11)
+psychopy==2026.2.4
+pyglet==1.5.27; platform_system != "Windows"
+pyglet==1.4.11; platform_system == "Windows"
+numpy==2.3.5
